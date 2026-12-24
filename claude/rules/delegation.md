@@ -20,6 +20,14 @@ for comfort and not for routine work.
 If this session already runs on the model `advisor` uses, you are your own advisor. Skip
 `advisor`, and use `reviewer` only when you want a reader who did not write the change.
 
+## Agent names
+
+The agents below may be installed under their short names or through a plugin, which adds a
+prefix such as `agent-config:scout`. Use whichever form is listed. If neither is, use
+`general-purpose`, set the model on the call to the one that agent runs on (`scout` and
+`mechanic` Haiku, `builder` Sonnet, `advisor` and `reviewer` Opus), and put the role and
+its limits, such as read-only, in the brief.
+
 ## The trade
 
 A subagent starts with none of your context. It knows only the brief, it returns only a

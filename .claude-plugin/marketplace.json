@@ -1,0 +1,14 @@
+{
+  "name": "agent-config",
+  "description": "Subagents for searching, mechanical work, building, advice and review.",
+  "owner": {
+    "name": "ABWalters"
+  },
+  "plugins": [
+    {
+      "name": "agent-config",
+      "source": "./claude/plugin",
+      "description": "Subagents for searching, mechanical work, building, advice and review."
+    }
+  ]
+}

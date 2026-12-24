@@ -1,0 +1,7 @@
+{
+  "name": "agent-config",
+  "description": "Subagents for searching, mechanical work, building, advice and review.",
+  "author": {
+    "name": "ABWalters"
+  }
+}
