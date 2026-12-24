@@ -1,0 +1,7 @@
+CLAUDE.md
+rules/delegation.md
+agents/advisor.md
+agents/builder.md
+agents/mechanic.md
+agents/reviewer.md
+agents/scout.md
